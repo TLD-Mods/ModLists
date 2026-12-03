@@ -1,153 +1,140 @@
 {
-	"currentVersion": "2.60",
-	"lastBigPatch": "2.58",
-	"latestGameBreaking": "2.58",
-	"melonloaderVersion": "0.7.2",
-	"melonNightly":false,
-	"lists": [
-		"https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/xpazeman.json",
-		"https://raw.githubusercontent.com/TLD-Mods/ModLists/master/zeobviouslyfakeacc.json",
-		"https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
-		"https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
-		"https://raw.githubusercontent.com/ttr/tld-modconfig-repo/master/ttr.json",
-		"https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/gruffcassquatch.json",
-		"https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-		"https://raw.githubusercontent.com/Filigrani/-ModListJson/main/modList.json",
-		"https://raw.githubusercontent.com/Fuar11/ModList/main/fuar_mods.json",
-		"https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/STBlade.json",
-		"https://raw.githubusercontent.com/Thekillergreece/mod_list/main/Thekillergreece.json",
-		"https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
-		"https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-		"https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
-		"https://gist.githubusercontent.com/Deaadman/3a1287ffab06a13f98b7d6a6f8785526/raw/ModList.json",
-		"https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
-		"https://raw.githubusercontent.com/Kaiusername/Mod-List/main/Kaiusername.json",
-		"https://raw.githubusercontent.com/TLD-Mods/ModLists/master/ds5678.json",
-		"https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/TonisGaming.JSON",
-		"https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/MarcyModList.json",
-		"https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
-		"https://raw.githubusercontent.com/Ezinw/ModListTLD/refs/heads/main/ModListTLD.json",
-		"https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
-		"https://raw.githubusercontent.com/moosemeat817/ModListJson/refs/heads/main/moosemeat_tld_mods.json",
-		"https://raw.githubusercontent.com/monsieurmeh/TLDModJSON/refs/heads/main/modlist.json",
-		"https://gitlab.com/TacticalEx/tld-tools-modlist/-/raw/main/tld-tools.json",
-		"https://raw.githubusercontent.com/BaltaZar-7/TLDmodsiteBalta/heads/main/ModlistFile.json",
-		"https://raw.githubusercontent.com/Atmudia/ModListJsonTLD/refs/heads/main/atmudia_tld_mods.json",
-		"https://raw.githubusercontent.com/hzb1130/modlistjson/main/hzb1130_modlistjson.json",
-		"https://raw.githubusercontent.com/EtherSystem/TLDModsListJson/refs/heads/main/modlist_EtherSystemMods.json",
-		"https://raw.githubusercontent.com/Data-0/ModsJson_And_Images/refs/heads/main/Data-0_Mods.json",
-		"https://raw.githubusercontent.com/okclm/ModListJson/refs/heads/main/okclm_tld_mods.json",
-		"https://raw.githubusercontent.com/Pathoschild/TheLongDarkMods/refs/heads/stable/mod-list.json",
-		"https://raw.githubusercontent.com/WillWunderhorn/LittleWolfStorm_tld_modlist/main/LittleWolfStorm_tld_modlist.json",
-		"https://raw.githubusercontent.com/JesseWV/TLDModsListJson/refs/heads/main/modlist_Lycanthor.json",
-		"https://raw.githubusercontent.com/karsontr13/TLD-Mod-List/refs/heads/main/modlist.json",
-		"https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Probie_Danileros_modlist.json"
-	],
-	"oldlists": [
-		"https://raw.githubusercontent.com/OceanManFR/ModList/master/oceanman.json",
-		"https://raw.githubusercontent.com/Remodor/TLD_ModInstallerDescription/main/Remodor.json",
-		"https://raw.githubusercontent.com/zorgesho/TheLongDarkMods/master/mod-list.json",
-		"https://raw.githubusercontent.com/TheDevv/tldmodlist/main/modlist.json",
-		"https://raw.githubusercontent.com/gamerFinn/json-for-website/main/XpazemanTLDWebsite.json",
-		"https://gist.githubusercontent.com/OrangeCrushMan/cc76700d022c800c2eac797a919197c8/raw/JoshuaAC.json",
-		"https://gist.githubusercontent.com/GamingWubba93/c03dffaef3a18d941dd7b71f893d70bd/raw/ancientgatekeeper.json",
-		"https://raw.githubusercontent.com/Kardyne/TLDModList/main/kardyne.json",
-		"https://gist.githubusercontent.com/werasik2aa/3a93f4e6d8042a893fce8e0613ce1e66/raw/nopirateonlysteam.json",
-		"https://gist.githubusercontent.com/bushtail/7b10288892a90d77ce0ef00904077f43/raw/bushtail.json",
-		"https://raw.githubusercontent.com/brecheisen37/TLD-Modlist/main/ModList.json",
-		"https://raw.githubusercontent.com/DeletedAccount01/ModListJson/main/deleted_tld_mods.json",
-		"https://raw.githubusercontent.com/Phaedrus3/ModListJson/main/phaedrus_tld_mods.json",
-	 	"https://raw.githubusercontent.com/yasenfire/tldmodlist/refs/heads/main/modlist.json"
-	],
-	"overrides": 
-	{
-		"BeachcombingAdjustments": 
-		{
-			"broken": true
-		},
-		"BetterWaterManagement": 
-		{
-			"broken": true
-		},
-		"ChooseStartingConditions":
-		{
-			"broken":true
-		},
-		"ChooseStartingLocation":
-		{
-			"broken":true
-		},
-		"CraftingHotkey":
-		{
-			"broken":true
-		},
-		"DrawFromDrawer":
-		{
-			"broken":true
-		},
-		"FasterHarvesting":
-		{
-			"broken":true
-		},
-		"FoxCompanion":
-		{
-		 	"broken":true
-		},
-		"ImprovedSoundtrack":
-		{
-			"broken":true
-		},
-		"LimitlessContainerSpace": 
-		{
-			"broken": true
-		},
-		"LitharsMending":
-		{
-			"broken":true
-		},
-		"MaintainYourself":
-		{
-			"broken":true
-		},
-		"MoreLockedDoors":
-		{
-			"broken":true
-		},
-		"RadialMenuUtilities":
-		{
-			"broken":true
-		},
-		"TinCanImprovements":
-		{
-			"broken":true
-		},
-		"TLDEpicGameModCompat":
-		{
-			"broken":true
-		},
-		"ToggleHUD":
-		{
-			"broken":true
-		},
-		"WolvesComeOutAtNight":
-		{
-			"broken":true
-		},
-		"ExtraGraphicsSettings":
-		{
-			"replaces":["DisableChromaticAberration","EnableStatusBarPercentages","FreeLookInCars"]
-		},		
-		"UniversalTweaks":
-		{
-			"replaces":["CarryWeightMod","WeightTweaks","EnableFeatProgressInCustomMode","LimitlessContainerSpace"]
-		},
-		"MapManager":
-		{
-			"replaces":["MapTweaks"]
-		},
-		"MarcysPlantHarvestTweaker":
-		{
-			"replaces":["PlantHarvestTweaker"]
-		}
-	}
+  "currentVersion": "2.60",
+  "lastBigPatch": "2.58",
+  "latestGameBreaking": "2.58",
+  "melonloaderVersion": "0.7.2",
+  "melonNightly": false,
+  "lists": [
+    "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/xpazeman.json",
+    "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/zeobviouslyfakeacc.json",
+    "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
+    "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "https://raw.githubusercontent.com/ttr/tld-modconfig-repo/master/ttr.json",
+    "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/gruffcassquatch.json",
+    "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
+    "https://raw.githubusercontent.com/Filigrani/-ModListJson/main/modList.json",
+    "https://raw.githubusercontent.com/Fuar11/ModList/main/fuar_mods.json",
+    "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/STBlade.json",
+    "https://raw.githubusercontent.com/Thekillergreece/mod_list/main/Thekillergreece.json",
+    "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
+    "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
+    "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "https://gist.githubusercontent.com/Deaadman/3a1287ffab06a13f98b7d6a6f8785526/raw/ModList.json",
+    "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "https://raw.githubusercontent.com/Kaiusername/Mod-List/main/Kaiusername.json",
+    "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/ds5678.json",
+    "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/TonisGaming.JSON",
+    "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/MarcyModList.json",
+    "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
+    "https://raw.githubusercontent.com/Ezinw/ModListTLD/refs/heads/main/ModListTLD.json",
+    "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "https://raw.githubusercontent.com/moosemeat817/ModListJson/refs/heads/main/moosemeat_tld_mods.json",
+    "https://raw.githubusercontent.com/monsieurmeh/TLDModJSON/refs/heads/main/modlist.json",
+    "https://gitlab.com/TacticalEx/tld-tools-modlist/-/raw/main/tld-tools.json",
+    "https://raw.githubusercontent.com/BaltaZar-7/TLDmodsiteBalta/heads/main/ModlistFile.json",
+    "https://raw.githubusercontent.com/Atmudia/ModListJsonTLD/refs/heads/main/atmudia_tld_mods.json",
+    "https://raw.githubusercontent.com/hzb1130/modlistjson/main/hzb1130_modlistjson.json",
+    "https://raw.githubusercontent.com/EtherSystem/TLDModsListJson/refs/heads/main/modlist_EtherSystemMods.json",
+    "https://raw.githubusercontent.com/Data-0/ModsJson_And_Images/refs/heads/main/Data-0_Mods.json",
+    "https://raw.githubusercontent.com/okclm/ModListJson/refs/heads/main/okclm_tld_mods.json",
+    "https://raw.githubusercontent.com/Pathoschild/TheLongDarkMods/refs/heads/stable/mod-list.json",
+    "https://raw.githubusercontent.com/WillWunderhorn/LittleWolfStorm_tld_modlist/main/LittleWolfStorm_tld_modlist.json",
+    "https://raw.githubusercontent.com/JesseWV/TLDModsListJson/refs/heads/main/modlist_Lycanthor.json",
+    "https://raw.githubusercontent.com/karsontr13/TLD-Mod-List/refs/heads/main/modlist.json",
+    "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Probie_Danileros_modlist.json",
+    "https://raw.githubusercontent.com/happyloa/TldBaseLedger/refs/heads/main/mod-list.json"
+  ],
+  "oldlists": [
+    "https://raw.githubusercontent.com/OceanManFR/ModList/master/oceanman.json",
+    "https://raw.githubusercontent.com/Remodor/TLD_ModInstallerDescription/main/Remodor.json",
+    "https://raw.githubusercontent.com/zorgesho/TheLongDarkMods/master/mod-list.json",
+    "https://raw.githubusercontent.com/TheDevv/tldmodlist/main/modlist.json",
+    "https://raw.githubusercontent.com/gamerFinn/json-for-website/main/XpazemanTLDWebsite.json",
+    "https://gist.githubusercontent.com/OrangeCrushMan/cc76700d022c800c2eac797a919197c8/raw/JoshuaAC.json",
+    "https://gist.githubusercontent.com/GamingWubba93/c03dffaef3a18d941dd7b71f893d70bd/raw/ancientgatekeeper.json",
+    "https://raw.githubusercontent.com/Kardyne/TLDModList/main/kardyne.json",
+    "https://gist.githubusercontent.com/werasik2aa/3a93f4e6d8042a893fce8e0613ce1e66/raw/nopirateonlysteam.json",
+    "https://gist.githubusercontent.com/bushtail/7b10288892a90d77ce0ef00904077f43/raw/bushtail.json",
+    "https://raw.githubusercontent.com/brecheisen37/TLD-Modlist/main/ModList.json",
+    "https://raw.githubusercontent.com/DeletedAccount01/ModListJson/main/deleted_tld_mods.json",
+    "https://raw.githubusercontent.com/Phaedrus3/ModListJson/main/phaedrus_tld_mods.json",
+    "https://raw.githubusercontent.com/yasenfire/tldmodlist/refs/heads/main/modlist.json"
+  ],
+  "overrides": {
+    "BeachcombingAdjustments": {
+      "broken": true
+    },
+    "BetterWaterManagement": {
+      "broken": true
+    },
+    "ChooseStartingConditions": {
+      "broken": true
+    },
+    "ChooseStartingLocation": {
+      "broken": true
+    },
+    "CraftingHotkey": {
+      "broken": true
+    },
+    "DrawFromDrawer": {
+      "broken": true
+    },
+    "FasterHarvesting": {
+      "broken": true
+    },
+    "FoxCompanion": {
+      "broken": true
+    },
+    "ImprovedSoundtrack": {
+      "broken": true
+    },
+    "LimitlessContainerSpace": {
+      "broken": true
+    },
+    "LitharsMending": {
+      "broken": true
+    },
+    "MaintainYourself": {
+      "broken": true
+    },
+    "MoreLockedDoors": {
+      "broken": true
+    },
+    "RadialMenuUtilities": {
+      "broken": true
+    },
+    "TinCanImprovements": {
+      "broken": true
+    },
+    "TLDEpicGameModCompat": {
+      "broken": true
+    },
+    "ToggleHUD": {
+      "broken": true
+    },
+    "WolvesComeOutAtNight": {
+      "broken": true
+    },
+    "ExtraGraphicsSettings": {
+      "replaces": [
+        "DisableChromaticAberration",
+        "EnableStatusBarPercentages",
+        "FreeLookInCars"
+      ]
+    },
+    "UniversalTweaks": {
+      "replaces": [
+        "CarryWeightMod",
+        "WeightTweaks",
+        "EnableFeatProgressInCustomMode",
+        "LimitlessContainerSpace"
+      ]
+    },
+    "MapManager": {
+      "replaces": ["MapTweaks"]
+    },
+    "MarcysPlantHarvestTweaker": {
+      "replaces": ["PlantHarvestTweaker"]
+    }
+  }
 }
