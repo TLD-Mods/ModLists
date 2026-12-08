@@ -41,7 +41,8 @@
 		"https://raw.githubusercontent.com/WillWunderhorn/LittleWolfStorm_tld_modlist/main/LittleWolfStorm_tld_modlist.json",
 		"https://raw.githubusercontent.com/JesseWV/TLDModsListJson/refs/heads/main/modlist_Lycanthor.json",
 		"https://raw.githubusercontent.com/karsontr13/TLD-Mod-List/refs/heads/main/modlist.json",
-		"https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Probie_Danileros_modlist.json"
+		"https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Probie_Danileros_modlist.json",
+		"https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json"
 	],
 	"oldlists": [
 		"https://raw.githubusercontent.com/OceanManFR/ModList/master/oceanman.json",
@@ -57,8 +58,7 @@
 		"https://raw.githubusercontent.com/brecheisen37/TLD-Modlist/main/ModList.json",
 		"https://raw.githubusercontent.com/DeletedAccount01/ModListJson/main/deleted_tld_mods.json",
 		"https://raw.githubusercontent.com/Phaedrus3/ModListJson/main/phaedrus_tld_mods.json",
-	 	"https://raw.githubusercontent.com/yasenfire/tldmodlist/refs/heads/main/modlist.json",
-		"https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json"
+	 	"https://raw.githubusercontent.com/yasenfire/tldmodlist/refs/heads/main/modlist.json"
 	],
 	"overrides": 
 	{
