@@ -62,6 +62,10 @@
 	],
 	"overrides": 
 	{
+		"ArrowMod": 
+		{
+			"broken": true
+		},
 		"BeachcombingAdjustments": 
 		{
 			"broken": true
