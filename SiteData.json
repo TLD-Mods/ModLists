@@ -62,6 +62,10 @@
 	],
 	"overrides": 
 	{
+		"FuelManager": 
+		{
+			"broken": true
+		},
 		"ArrowMod": 
 		{
 			"broken": true
