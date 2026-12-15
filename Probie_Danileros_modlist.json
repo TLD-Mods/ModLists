@@ -80,10 +80,10 @@
 		},
 		{
 			"name": "QoL Firestart",
-			"version": "1.1.1",
-			"updated": "2026-08-25",
+			"version": "1.1.2",
+			"updated": "2026-09-12",
 			"modURL": "https://github.com/Danileros/QoLFirestart",
-			"downloadURL": "https://github.com/Danileros/QoLFirestart/releases/download/v1.1.1/QoLFireStart.dll",
+			"downloadURL": "https://github.com/Danileros/QoLFirestart/releases/download/v1.1.2/QoLFireStart1.1.2.zip",
 			"status": {
 				"working": true,
 				"beta": false,
