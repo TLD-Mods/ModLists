@@ -1,0 +1,836 @@
+{
+	"version": "2",
+	"author": "Romain",
+	"authorURL": "https://github.com/RomainDeschampsFR?tab=repositories",
+	"supportURL": "",
+	"mods": [
+		{
+			"type": "mod",
+			"version": "1.6.0",
+			"name": "CarcassYieldTweaker",
+			"displayName": "Carcass Yield Tweaker",
+			"author": "Romain, Lycanthor",
+			"previousAuthors": "Joshuaac",
+			"released": "2023-11-05",
+			"updated": "2025-01-21",
+			"downloadURL": "https://github.com/RomainDeschampsFR/CarcassYieldTweaker/releases/download/1.6.0/CarcassYieldTweaker.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/CarcassYieldTweaker",
+			"description": "Allows adjustment of carcass yield and harvesting time.",
+			"tags": "",
+			"categories": [
+				"Overhaul",
+				"Cheats"
+			],
+			"gameversion": [
+				"vanilla",
+				"tftft"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://user-images.githubusercontent.com/38351288/281892254-90e50b07-3987-4deb-8588-6055d3c39a2c.png&s=600"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "* Change amount of available Meat, Guts, and Hide/Feathers upon killing any animal in The Long Dark\n* Change the size of quartering bags and the quartering waste amount\n* Change Fat to Meat Ratio for each animal\n\n* Allow total harvest time limit change; 1-24 hour range; time bar updates accordingly\n* Change the time it takes to quarter each animal\n* Change the time it takes to harvest meat from thawed and frozen carcasses (global multiplier))\n* Change the time it take to harvest guts (global multiplier)\n* Change the time it take to harvest hides and feathers (per animal)\n* Change Carcass Decay Rates (per animal, multiplier)",
+				"issues": "Few issues with the Harvest panel.\nEspecially the time displayed.\nThere's workarounds."
+			},
+			"testedon": {
+				"tldversion": "2.39",
+				"mlversion": "0.6.6"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "2.2.0",
+			"name": "TargetPracticeAndMasterHunter",
+			"displayName": "Target Practice & Master Hunter",
+			"author": "Romain",
+			"previousAuthors": "MikeyPdog, ds5678, Thekillergreece",
+			"released": "2023-11-05",
+			"updated": "2023-11-05",
+			"downloadURL": "https://github.com/RomainDeschampsFR/TargetPracticeAndMasterHunter/releases/download/2.2.0/TargetPracticeAndMasterHunter.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/TargetPracticeAndMasterHunter",
+			"description": "Target Practice : Provides a bunch training features allowing you to practice and have fun.\nMaster Hunter : Offers numerous options to block your automatic, effortless progression through skill levels, ensuring that you earn them more.\nSee ReadMe for more details.",
+			"tags": "",
+			"categories": [
+				"Gameplay",
+				"Overhaul",
+				"Misc"
+			],
+			"gameversion": [
+				"vanilla",
+				"tftft"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://user-images.githubusercontent.com/38351288/281917179-a6c539e3-a369-4b4f-af2c-b7ca403ba5b5.jpg&s=600"
+			],
+			"dependencies": [
+				"ModSettings",
+				"ModData"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.23",
+				"mlversion": "0.6.1"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "UseTheWorstFirstAndDropStone",
+			"displayName": "Use The Worst First And Drop Stone",
+			"author": "Romain",
+			"previousAuthors": "",
+			"released": "2023-11-09",
+			"updated": "2023-11-09",
+			"downloadURL": "https://github.com/RomainDeschampsFR/UseTheWorstFirstAndDropStone/releases/download/1.0.0/UseTheWorstFirstAndDropStone.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/UseTheWorstFirstAndDropStone",
+			"description": "Allows you to use the worst condition items first in radial menu and other cases.\nAllows you to drop stones/tinders instead of decoy to mark paths. \nSee ReadMe for more details.",
+			"tags": "",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla",
+				"tftft"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://user-images.githubusercontent.com/38351288/281922507-fd6d4c4a-552c-4771-b473-9c25783b7689.png&s=600"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.23",
+				"mlversion": "0.6.1"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.1.1",
+			"name": "ResearchBookTweaker",
+			"displayName": "Research Book Tweaker",
+			"author": "Romain",
+			"previousAuthors": "zeobviouslyfakeacc",
+			"released": "2023-11-08",
+			"updated": "2026-01-25",
+			"downloadURL": "https://github.com/RomainDeschampsFR/ResearchBookTweaker/releases/download/1.1.1/ResearchBookTweaker.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/ResearchBookTweaker",
+			"description": "Formely Shorter Read Intervals Mod",
+			"tags": "",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://user-images.githubusercontent.com/38351288/283618634-c5d11e63-ee00-4850-bdff-d767781a65c5.png&s=600"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": ["ShorterReadingIntervals","ShorterReadingIntervalsLegacy"]
+		},
+		{
+			"type": "mod",
+			"version": "2.2.2",
+			"name": "BleedingRevamped",
+			"displayName": "Bleeding Revamped",
+			"author": "Romain",
+			"previousAuthors": "Deus13",
+			"released": "2023-11-07",
+			"updated": "2026-05-25",
+			"downloadURL": "https://github.com/RomainDeschampsFR/BleedingRevamped/releases/download/2.2.2/BleedingRevamped.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/BleedingRevamped",
+			"description": "Revamped bleeding mechanic for animals.",
+			"tags": "",
+			"categories": [
+				"Overhaul"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://user-images.githubusercontent.com/38351288/281925127-62f56906-2afb-4c01-9ac0-e7c64848f08e.png&s=600"
+			],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.55",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "3.4.0",
+			"name": "Solstice",
+			"displayName": "Solstice",
+			"author": "Romain",
+			"previousAuthors": "WulfMarius, JoeBuckley",
+			"released": "2023-12-17",
+			"updated": "2025-02-08",
+			"downloadURL": "https://github.com/RomainDeschampsFR/Solstice/releases/download/3.4.0/Solstice.7z",
+			"modURL": "https://github.com/RomainDeschampsFR/Solstice",
+			"description": "Add seasons into TLD",
+			"tags": "",
+			"categories": [
+				"Gameplay",
+				"Overhaul"
+			],
+			"gameversion": [
+				"vanilla",
+				"tftft"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://github.com/RomainDeschampsFR/Solstice/assets/38351288/39e3e8ef-99d8-4c9c-940e-a9344c260c53&s=600"
+			],
+			"dependencies": [
+				"ModSettings",
+				"ModData"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.40",
+				"mlversion": "0.6.6"
+			},
+			"updater": {
+				"enable": false,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.4.2",
+			"name": "AllRandomLayoutsAtOnce",
+			"displayName": "All Random Layouts At Once",
+			"author": "Romain",
+			"previousAuthors": "",
+			"released": "2025-01-18",
+			"updated": "2025-06-01",
+			"downloadURL": "https://github.com/RomainDeschampsFR/AllRandomLayoutsAtOnce/releases/download/1.4.2/AllRandomLayoutsAtOnce.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/AllRandomLayoutsAtOnce",
+			"description": "This mod allows you to combine all random layouts in the same run.",
+			"tags": "",
+			"categories": [
+				"Quality of Life",
+				"Base Building",
+				"Cheats",
+				"Misc"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "Allow to enable in a single save :\n* All vanilla lootable buildings\n* All prepper caches full\n\n* All snow shelters and campfires\n* All vanilla doors for fishing huts\n* All mementos\n* Both signal fires in HRV",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.55",
+				"mlversion": "v0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.4.1",
+			"name": "RememberBreakDownItem",
+			"displayName": "Remember Break Down Item",
+			"author": "Romain",
+			"previousAuthors": "zeobviouslyfakeacc",
+			"released": "2025-01-22",
+			"updated": "2026-01-25",
+			"downloadURL": "https://github.com/RomainDeschampsFR/RememberBreakDownItem/releases/download/1.4.1/RememberBreakDownItem.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/RememberBreakDownItem",
+			"description": "",
+			"tags": "",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "v0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.1.1",
+			"name": "BlueprintCleaner",
+			"displayName": "Blueprint Cleaner",
+			"author": "Romain",
+			"previousAuthors": "",
+			"released": "2025-02-06",
+			"updated": "2026-02-07",
+			"downloadURL": "https://github.com/RomainDeschampsFR/BlueprintCleaner/releases/download/1.1.1/BlueprintCleaner.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/BlueprintCleaner",
+			"description": "- This mod adds a little QoL to your Crafting/Cooking Panels.\n- It lets you hide/display the Blueprint/recipe you want whenever you want to keep your panels as clean as possible.",
+			"tags": "",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.1",
+			"name": "ImprovedRestForAll",
+			"displayName": "Improved Rest For All",
+			"author": "Romain",
+			"previousAuthors": "",
+			"released": "2025-02-18",
+			"updated": "2026-02-07",
+			"downloadURL": "https://github.com/RomainDeschampsFR/ImprovedRestForAll/releases/download/1.0.1/ImprovedRestForAll.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/ImprovedRestForAll",
+			"description": "This mod allows condition recovery from Improved Rest Buff when Condition Recovery During Rest is set to none (Custom Mode).",
+			"tags": "",
+			"categories": [
+				"Quality of Life",
+				"Gameplay",
+				"Misc"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/18f257b6-a644-4cfe-81c4-07703eecd7ae&s=600"
+			],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "2.1.1",
+			"name": "FoodTweaker",
+			"displayName": "Food Tweaker",
+			"author": "Romain",
+			"previousAuthors": "Cass, ttr, Deus, Phaedrus, The Illusion",
+			"released": "2025-02-20",
+			"updated": "2026-02-09",
+			"downloadURL": "https://github.com/RomainDeschampsFR/FoodTweaker/releases/download/2.1.1/FoodTweaker.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/FoodTweaker",
+			"description": "Food Tweaker. What does it do? It tweaks food.",
+			"tags": "",
+			"categories": [
+				"Gameplay",
+				"Food"
+			],
+			"gameversion": [
+				"tftft"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/41e52fea-94c6-4017-a6d7-19e94bbfbc2b&s=600"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": "Realistic values for Hydration & Vitamin C are missing. You have to set them yourself before starting a new game."
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "2.1.2",
+			"name": "BedrollTweaker",
+			"displayName": "Bedroll Tweaker",
+			"author": "Romain",
+			"previousAuthors": "Cass, Phaedrus, The Illusion",
+			"released": "2025-02-24",
+			"updated": "2026-02-09",
+			"downloadURL": "https://github.com/RomainDeschampsFR/BedrollTweaker/releases/download/2.1.2/BedrollTweaker.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/BedrollTweaker/",
+			"description": "* Adjust the warmth, the weight, the decay rates for each bedroll type.\n* Enable bedrolls to \"stack\" warmth bonuses",
+			"tags": "",
+			"categories": [
+				"Gameplay",
+				"Gear Items",
+				"Cheats",
+				"Misc"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/bf81c8a7-6333-4562-b605-22b476b4d5dd&s=600"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.1",
+			"name": "PauseInJournal",
+			"displayName": "Pause In Journal",
+			"author": "Romain",
+			"previousAuthors": "",
+			"released": "2025-03-17",
+			"updated": "2026-02-07",
+			"downloadURL": "https://github.com/RomainDeschampsFR/PauseInJournal/releases/download/1.0.1/PauseInJournal.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/PauseInJournal",
+			"description": "The game will be paused in any category of the Journal",
+			"tags": "",
+			"categories": [
+				"Quality of Life",
+				"Cheats"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/fed5d742-2ad8-4a5a-8b42-9f96a24b8211&s=600"
+			],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.2.1",
+			"name": "PickWaterFromFishingHoles",
+			"displayName": "Pick Water From Fishing Holes",
+			"author": "Romain",
+			"previousAuthors": "",
+			"released": "2025-03-17",
+			"updated": "2026-02-09",
+			"downloadURL": "https://github.com/RomainDeschampsFR/PickWaterFromFishingHoles/releases/download/1.2.1/PickWaterFromFishingHoles.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/PickWaterFromFishingHoles/",
+			"description": "Collect an unlimited amount of non-potable water from freshwater fishing holes.",
+			"tags": "",
+			"categories": [
+				"Quality of Life",
+				"Gameplay",
+				"Cheats"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/27a10b0a-14d9-4bc0-beaf-57934fa5c87d&s=600"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "2.5.2",
+			"name": "GearDecayModifier",
+			"displayName": "Gear Decay Modifier",
+			"author": "Romain",
+			"previousAuthors": "Xpazeman",
+			"released": "2025-03-26",
+			"updated": "2026-01-25",
+			"downloadURL": "https://github.com/RomainDeschampsFR/GearDecayModifier/releases/download/2.5.2/GearDecayModifier.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/GearDecayModifier",
+			"description": "Mod for The Long Dark to modify decay rates of gear. Settings go from completely stopping decay to making it much faster. Various categories to change.",
+			"tags": "gear, decay, spoiled",
+			"categories": [
+				"Gameplay",
+				"Cheats"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.1.1",
+			"name": "TorchTweaker",
+			"displayName": "Torch Tweaker",
+			"author": "Romain",
+			"previousAuthors": "",
+			"released": "2025-03-27",
+			"updated": "2026-02-07",
+			"downloadURL": "https://github.com/RomainDeschampsFR/TorchTweaker/releases/download/1.1.1/TorchTweaker.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/TorchTweaker/",
+			"description": "Tweaks a few torch parameters and allow the player to lit torches from lanterns",
+			"tags": "",
+			"categories": [
+				"Gameplay",
+				"Cheats",
+				"Misc"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/8389ed38-79eb-459c-b4fa-a2f3243d417c&s=600"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "2.4.1",
+			"name": "KeroseneLampTweaks",
+			"displayName": "Kerosene Lamp Tweaks",
+			"author": "Romain",
+			"previousAuthors": "Xpazeman",
+			"released": "2025-04-01",
+			"updated": "2026-02-07",
+			"downloadURL": "https://github.com/RomainDeschampsFR/KeroseneLampTweaks/releases/download/2.4.1/KeroseneLampTweaks.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/KeroseneLampTweaks/",
+			"description": "Modify the rates of fuel consumption for kerosene lamps, add decay for them and change the color they emit.",
+			"tags": "",
+			"categories": [
+				"Quality of Life",
+				"Gameplay",
+				"Gear Items",
+				"Cheats",
+				"Misc"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/a3764279-6ef7-43d4-94e9-362c06c7af17&s=600"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.51",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.2",
+			"name": "ImprovedMagnifyingLens",
+			"displayName": "Improved Magnifying Lens",
+			"author": "Romain",
+			"previousAuthors": "",
+			"released": "2025-04-01",
+			"updated": "2026-07-06",
+			"downloadURL": "https://github.com/RomainDeschampsFR/ImprovedMagnifyingLens/releases/download/1.0.2/ImprovedMagnifyingLens.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/ImprovedMagnifyingLens/",
+			"description": "Add a little realism to lighting a fire with a magnifying glass",
+			"tags": "",
+			"categories": [
+				"Gameplay",
+				"Gear Items"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/e9fea722-f788-4eda-80bf-0ee28e2d6b63&s=600"
+			],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.55",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.2.2",
+			"name": "BetterSkillXP",
+			"displayName": "Better Skill XP",
+			"author": "Romain",
+			"previousAuthors": "",
+			"released": "2025-04-05",
+			"updated": "2026-05-19",
+			"downloadURL": "https://github.com/RomainDeschampsFR/BetterSkillXP/releases/download/1.2.2/BetterSkillXP.dll",
+			"modURL": "https://github.com/RomainDeschampsFR/BetterSkillXP",
+			"description": "With this mod skills points are earned based on (tweakable) time spent doing stuff",
+			"tags": "",
+			"categories": [
+				"Overhaul"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModSettings",
+				"ModData"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.55",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		}
+	]
+}
