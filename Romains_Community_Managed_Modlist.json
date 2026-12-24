@@ -39,8 +39,8 @@
 				"issues": "Few issues with the Harvest panel.\nEspecially the time displayed.\nThere's workarounds."
 			},
 			"testedon": {
-				"tldversion": "2.39",
-				"mlversion": "0.6.6"
+				"tldversion": "2.61",
+				"mlversion": "0.7.2"
 			},
 			"updater": {
 				"enable": true,
@@ -130,8 +130,8 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.23",
-				"mlversion": "0.6.1"
+				"tldversion": "2.61",
+				"mlversion": "0.7.2"
 			},
 			"updater": {
 				"enable": true,
@@ -217,7 +217,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -263,8 +263,8 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.40",
-				"mlversion": "0.6.6"
+				"tldversion": "2.61",
+				"mlversion": "0.7.2"
 			},
 			"updater": {
 				"enable": false,
@@ -307,8 +307,8 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
-				"mlversion": "v0.7.2"
+				"tldversion": "2.61",
+				"mlversion": "0.7.2"
 			},
 			"updater": {
 				"enable": true,
@@ -346,8 +346,8 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
-				"mlversion": "v0.7.2"
+				"tldversion": "2.61",
+				"mlversion": "0.7.2"
 			},
 			"updater": {
 				"enable": true,
@@ -430,7 +430,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -562,7 +562,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -649,7 +649,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -741,7 +741,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -783,7 +783,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -825,7 +825,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.55",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
