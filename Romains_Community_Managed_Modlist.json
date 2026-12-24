@@ -51,15 +51,15 @@
 		},
 		{
 			"type": "mod",
-			"version": "2.2.0",
+			"version": "2.2.1",
 			"name": "TargetPracticeAndMasterHunter",
 			"displayName": "Target Practice & Master Hunter",
 			"author": "Romain",
 			"previousAuthors": "MikeyPdog, ds5678, Thekillergreece",
 			"released": "2023-11-05",
-			"updated": "2023-11-05",
-			"downloadURL": "https://github.com/RomainDeschampsFR/TargetPracticeAndMasterHunter/releases/download/2.2.0/TargetPracticeAndMasterHunter.dll",
-			"modURL": "https://github.com/RomainDeschampsFR/TargetPracticeAndMasterHunter",
+			"updated": "2026-12-23",
+			"downloadURL": "https://github.com/leatherneck6017/TargetPracticeAndMasterHunter/releases/download/v2.2.1/TargetPracticeAndMasterHunter.dll",
+			"modURL": "https://github.com/leatherneck6017/TargetPracticeAndMasterHunter",
 			"description": "Target Practice : Provides a bunch training features allowing you to practice and have fun.\nMaster Hunter : Offers numerous options to block your automatic, effortless progression through skill levels, ensuring that you earn them more.\nSee ReadMe for more details.",
 			"tags": "",
 			"categories": [
@@ -86,8 +86,8 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.23",
-				"mlversion": "0.6.1"
+				"tldversion": "2.61",
+				"mlversion": "0.7.2"
 			},
 			"updater": {
 				"enable": true,
@@ -142,15 +142,15 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.1.1",
+			"version": "1.1.2",
 			"name": "ResearchBookTweaker",
 			"displayName": "Research Book Tweaker",
 			"author": "Romain",
 			"previousAuthors": "zeobviouslyfakeacc",
 			"released": "2023-11-08",
-			"updated": "2026-01-25",
-			"downloadURL": "https://github.com/RomainDeschampsFR/ResearchBookTweaker/releases/download/1.1.1/ResearchBookTweaker.dll",
-			"modURL": "https://github.com/RomainDeschampsFR/ResearchBookTweaker",
+			"updated": "2026-12-23",
+			"downloadURL": "https://github.com/leatherneck6017/ResearchBookTweaker/releases/download/v1.1.2/ResearchBookTweaker.dll",
+			"modURL": "https://github.com/leatherneck6017/ResearchBookTweaker",
 			"description": "Formely Shorter Read Intervals Mod",
 			"tags": "",
 			"categories": [
@@ -173,7 +173,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -181,7 +181,10 @@
 				"downloads": []
 			},
 			"aliases": [],
-			"replaces": ["ShorterReadingIntervals","ShorterReadingIntervalsLegacy"]
+			"replaces": [
+				"ShorterReadingIntervals",
+				"ShorterReadingIntervalsLegacy"
+			]
 		},
 		{
 			"type": "mod",
@@ -355,15 +358,15 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.1.1",
+			"version": "1.1.2",
 			"name": "BlueprintCleaner",
 			"displayName": "Blueprint Cleaner",
 			"author": "Romain",
 			"previousAuthors": "",
 			"released": "2025-02-06",
-			"updated": "2026-02-07",
-			"downloadURL": "https://github.com/RomainDeschampsFR/BlueprintCleaner/releases/download/1.1.1/BlueprintCleaner.dll",
-			"modURL": "https://github.com/RomainDeschampsFR/BlueprintCleaner",
+			"updated": "2026-12-23",
+			"downloadURL": "https://github.com/leatherneck6017/BlueprintCleaner/releases/download/v1.1.2/BlueprintCleaner.dll",
+			"modURL": "https://github.com/leatherneck6017/BlueprintCleaner",
 			"description": "- This mod adds a little QoL to your Crafting/Cooking Panels.\n- It lets you hide/display the Blueprint/recipe you want whenever you want to keep your panels as clean as possible.",
 			"tags": "",
 			"categories": [
@@ -384,7 +387,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -439,15 +442,15 @@
 		},
 		{
 			"type": "mod",
-			"version": "2.1.1",
+			"version": "2.2.2",
 			"name": "FoodTweaker",
 			"displayName": "Food Tweaker",
 			"author": "Romain",
 			"previousAuthors": "Cass, ttr, Deus, Phaedrus, The Illusion",
 			"released": "2025-02-20",
-			"updated": "2026-02-09",
-			"downloadURL": "https://github.com/RomainDeschampsFR/FoodTweaker/releases/download/2.1.1/FoodTweaker.dll",
-			"modURL": "https://github.com/RomainDeschampsFR/FoodTweaker",
+			"updated": "2026-12-23",
+			"downloadURL": "https://github.com/leatherneck6017/FoodTweaker/releases/download/v2.2.2/FoodTweaker.dll",
+			"modURL": "https://github.com/leatherneck6017/FoodTweaker",
 			"description": "Food Tweaker. What does it do? It tweaks food.",
 			"tags": "",
 			"categories": [
@@ -471,7 +474,7 @@
 				"issues": "Realistic values for Hydration & Vitamin C are missing. You have to set them yourself before starting a new game."
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -483,15 +486,15 @@
 		},
 		{
 			"type": "mod",
-			"version": "2.1.2",
+			"version": "2.1.3",
 			"name": "BedrollTweaker",
 			"displayName": "Bedroll Tweaker",
 			"author": "Romain",
 			"previousAuthors": "Cass, Phaedrus, The Illusion",
 			"released": "2025-02-24",
-			"updated": "2026-02-09",
-			"downloadURL": "https://github.com/RomainDeschampsFR/BedrollTweaker/releases/download/2.1.2/BedrollTweaker.dll",
-			"modURL": "https://github.com/RomainDeschampsFR/BedrollTweaker/",
+			"updated": "2026-12-23",
+			"downloadURL": "https://github.com/leatherneck6017/BedrollTweaker/releases/download/v2.1.3/BedrollTweaker.dll",
+			"modURL": "https://github.com/leatherneck6017/BedrollTweaker",
 			"description": "* Adjust the warmth, the weight, the decay rates for each bedroll type.\n* Enable bedrolls to \"stack\" warmth bonuses",
 			"tags": "",
 			"categories": [
@@ -517,7 +520,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -571,15 +574,15 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.2.1",
+			"version": "1.2.2",
 			"name": "PickWaterFromFishingHoles",
 			"displayName": "Pick Water From Fishing Holes",
 			"author": "Romain",
 			"previousAuthors": "",
 			"released": "2025-03-17",
-			"updated": "2026-02-09",
-			"downloadURL": "https://github.com/RomainDeschampsFR/PickWaterFromFishingHoles/releases/download/1.2.1/PickWaterFromFishingHoles.dll",
-			"modURL": "https://github.com/RomainDeschampsFR/PickWaterFromFishingHoles/",
+			"updated": "2026-12-23",
+			"downloadURL": "https://github.com/leatherneck6017/PickWaterFromFishingHoles/releases/download/v1.2.2/PickWaterFromFishingHoles.dll",
+			"modURL": "https://github.com/leatherneck6017/PickWaterFromFishingHoles",
 			"description": "Collect an unlimited amount of non-potable water from freshwater fishing holes.",
 			"tags": "",
 			"categories": [
@@ -604,7 +607,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
@@ -658,15 +661,15 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.1.1",
+			"version": "1.1.2",
 			"name": "TorchTweaker",
 			"displayName": "Torch Tweaker",
 			"author": "Romain",
 			"previousAuthors": "",
 			"released": "2025-03-27",
-			"updated": "2026-02-07",
-			"downloadURL": "https://github.com/RomainDeschampsFR/TorchTweaker/releases/download/1.1.1/TorchTweaker.dll",
-			"modURL": "https://github.com/RomainDeschampsFR/TorchTweaker/",
+			"updated": "2026-12-23",
+			"downloadURL": "https://github.com/leatherneck6017/TorchTweaker/releases/download/v1.1.2/TorchTweaker.dll",
+			"modURL": "https://github.com/leatherneck6017/TorchTweaker",
 			"description": "Tweaks a few torch parameters and allow the player to lit torches from lanterns",
 			"tags": "",
 			"categories": [
@@ -691,7 +694,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.51",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
